@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <!-- ============================================================
+       CORE META
+       ============================================================ -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  
+  <!-- ============================================================
+       SEO
+       ============================================================ -->
+  <title>World Tech Codex | Web Design, Web Apps &amp; Software Company in Baangladesh</title>
+  <meta name="description" content="World Tech Codex is a Bahawalpur technology company that designs, builds and maintains websites, web applications and AI-powered tools. Get a free quote today.">
+  <meta name="keywords" content="web design Bangladesh, web development Pakistan, WordPress development, e-commerce, web applications, AI automation, IT company">
+  <meta name="author" content="World Tech Codex">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#172B85">
+  <!-- TODO (before launch): replace with your real domain -->
+  <link rel="canonical" href="https://www.example.com/">
+
+  <!-- ============================================================
+       OPEN GRAPH / TWITTER
+       ============================================================ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="World Tech Codex">
+  <meta property="og:title" content="World Tech Codex | We Build Websites and Software That Grow Your Business">
+  <meta property="og:description" content="Websites, maintenance and custom web applications, all under one roof.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/assets/images/og-cover.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.example.com/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="World Tech Codex: websites, web applications and AI solutions">
+
+  <!-- ============================================================
+       FAVICON
+       ============================================================ -->
+  <link rel="icon" href="assets/images/favicon.png" type="image/svg+xml">
+
+  <!-- ============================================================
+       PERFORMANCE: preconnect to third-party origins
+       ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+
+  
+  <!-- ============================================================
+       FONTS: Poppins (400, 500, 600, 700, 800)
+       ============================================================ -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ============================================================
+       VENDOR CSS: Bootstrap 5.3, Bootstrap Icons, AOS
+       ============================================================ -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- ============================================================
+       PROJECT CSS (must load last so it can override vendors)
+       ============================================================ -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/footer.css">
+
+  <!-- If JavaScript is disabled, AOS would leave elements invisible. Reveal them. -->
+ 
+  <noscript>
+      <!-- Structured data: helps Google show the business correctly.
+       TODO (before launch): replace example.com URLs and add your real social profile URLs to sameAs. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "World Tech Codex",
+    "description": "Web design, web development, website maintenance, web applications and AI automation.",
+    "url": "https://www.example.com/",
+    "logo": "https://www.example.com/assets/images/logo-mark.svg",
+    "image": "https://www.example.com/assets/images/og-cover.jpg",
+    "telephone": "+92 323 3527130",
+    "email": "worldtechcodex@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bangladesh",
+      "addressRegion": "Dhaka",
+      "addressCountry": "BD"
+    },
+    "areaServed": "Worldwide",
+    "sameAs": []
+  }
+  </script>
+    <style>
+      [data-aos] { opacity: 1 !important; transform: none !important; pointer-events: auto !important; }
+    </style>
+  </noscript>
+  
+</head>
+
+<body>
+
+  
+  <!-- Accessibility: lets keyboard users skip the navigation -->
+  <a class="visually-hidden-focusable wtc-skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================================================
+       HEADER: fixed navbar (PHASE 2)
+       JS adds .is-scrolled (after scrolling) and .is-menu-open (mobile)
+       ============================================================ -->
+  <header id="site-header" class="site-header">
+    <nav class="navbar navbar-expand-lg wtc-navbar" aria-label="Main navigation">
+      <div class="container">
+
+        <!-- Brand: emblem image + live text (uses Poppins from the page) -->
+        <a class="navbar-brand wtc-brand" href="#home" aria-label="Websofteko, back to top">
+          <img class="wtc-brand__mark" src="assets/images/logo-mark.png" alt="" width="95" height="95">
+          
+        </a>
+
+        <!-- Mobile hamburger (animates into an X when expanded) -->
+        <button class="navbar-toggler wtc-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+          <span class="wtc-toggler__bar"></span>
+          <span class="wtc-toggler__bar"></span>
+          <span class="wtc-toggler__bar"></span>
+        </button>
+
+        <!-- Collapsible area -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-lg-auto align-items-lg-center mb-3 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home" aria-current="location">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+
+            <!-- Services dropdown.
+                 Phase 4 will point each item to its own service card (e.g. #service-wordpress). -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#services" role="button"
+                 data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#services"><i class="bi bi-window-desktop" aria-hidden="true"></i>Web Design &amp; Development</a></li>
+                <li><a class="dropdown-item" href="#services"><i class="bi bi-tools" aria-hidden="true"></i>Website Maintenance</a></li>
+                <li><a class="dropdown-item" href="#services"><i class="bi bi-braces" aria-hidden="true"></i>Web Application Development</a></li>
+                <li><a class="dropdown-item" href="#services"><i class="bi bi-wordpress" aria-hidden="true"></i>WordPress Development</a></li>
+                <li><a class="dropdown-item" href="#services"><i class="bi bi-cart3" aria-hidden="true"></i>E-commerce Development</a></li>
+                <li><a class="dropdown-item" href="#services"><i class="bi bi-megaphone" aria-hidden="true"></i>Digital Marketing</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item dropdown-item--all" href="#services"><i class="bi bi-arrow-right" aria-hidden="true"></i>View All Services</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Our Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+
+          <!-- Primary CTA -->
+          <a class="btn-wtc nav-cta" href="#contact">
+            <i class="bi bi-briefcase" aria-hidden="true"></i> Apply Now
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+    <main id="main" tabindex="-1">
+
+    <!-- ==========================================================
+         HERO (PHASE 2)
+         ========================================================== -->
+    <section id="home" class="section section--hero section--gradient hero" aria-labelledby="hero-title">
+
+      <!-- Decorative background (all aria-hidden) -->
+      <span class="deco-blob deco-blob--lg hero-deco-blob" aria-hidden="true"></span>
+      <span class="deco-ring hero-deco-ring" aria-hidden="true">
+        <i class="bi bi-code-slash hero-deco-ring__icon"></i>
+      </span>
+      <span class="deco-dots hero-deco-dots hero-deco-dots--left" aria-hidden="true"></span>
+      <span class="deco-dots deco-dots--lg hero-deco-dots hero-deco-dots--right" aria-hidden="true"></span>
+
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+
+          <!-- LEFT: copy + CTAs -->
+          <div class="col-lg-6">
+            <span class="hero-eyebrow" data-aos="fade-up">
+              <span class="hero-eyebrow__dot" aria-hidden="true"></span>
+              Web &middot; Software &middot; AI Solutions
+            </span>
+
+            <h1 id="hero-title" class="display-title" data-aos="fade-up" data-aos-delay="80">
+              We build websites and software that
+              <span class="text-gradient">grow your business</span>
+            </h1>
+
+            <p class="lead-text mt-3 mb-4" data-aos="fade-up" data-aos-delay="160">
+              World Tech Codex is a Bahawalpur technology company. We design, build and maintain
+              websites, web applications and AI-powered tools.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row gap-3" data-aos="fade-up" data-aos-delay="240">
+              <a href="#services" class="btn-wtc btn-lg-wtc btn-block-mobile">
+                Our Services <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn-wtc-outline btn-lg-wtc btn-block-mobile">Contact Us</a>
+            </div>
+
+            <ul class="hero-points list-unstyled" data-aos="fade-up" data-aos-delay="320">
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Fixed-scope pricing</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Mobile-first design</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Ongoing support</li>
+            </ul>
+          </div>
+
+          <!-- RIGHT: decorative tech illustration (hidden from assistive tech) -->
+          <div class="col-lg-6">
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="150" aria-hidden="true">
+              <div class="hero-stage">
+                <span class="hero-stage__glow"></span>
+                <span class="deco-ring hero-stage__ring"></span>
+
+                <!-- Browser window mockup -->
+                <div class="hero-window">
+                  <div class="hero-window__bar">
+                    <span class="hero-window__dot"></span>
+                    <span class="hero-window__dot"></span>
+                    <span class="hero-window__dot"></span>
+                    <span class="hero-window__url"><i class="bi bi-lock-fill"></i>yourbusiness.com</span>
+                  </div>
+                  <div class="hero-window__body">
+                    <div class="hero-metrics">
+                      <div class="hero-metric"><span class="hero-metric__label"></span><span class="hero-metric__value"></span></div>
+                      <div class="hero-metric"><span class="hero-metric__label"></span><span class="hero-metric__value"></span></div>
+                      <div class="hero-metric"><span class="hero-metric__label"></span><span class="hero-metric__value"></span></div>
+                    </div>
+                    <div class="hero-chart">
+                      <span class="hero-chart__bar"></span>
+                      <span class="hero-chart__bar"></span>
+                      <span class="hero-chart__bar"></span>
+                      <span class="hero-chart__bar"></span>
+                      <span class="hero-chart__bar"></span>
+                      <span class="hero-chart__bar"></span>
+                      <span class="hero-chart__bar"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Code card -->
+                <div class="hero-code hero-float hero-float--slow">
+                  <pre class="hero-code__pre"><code><span class="tk-k">const</span> site = <span class="tk-f">build</span>({
+  design: <span class="tk-s">'responsive'</span>,
+  seo: <span class="tk-b">true</span>,
+  growth: <span class="tk-b">true</span>
+});</code></pre>
+                </div>
+
+                <!-- Floating pill + icon chips -->
+                <span class="hero-pill hero-float hero-float--d1"><i class="bi bi-phone"></i>Mobile ready</span>
+                <span class="hero-chip hero-chip--1 hero-float hero-float--d2"><i class="bi bi-lightning-charge-fill"></i></span>
+                <span class="hero-chip hero-chip--2 hero-float hero-float--d3"><i class="bi bi-code-slash"></i></span>
+                <span class="hero-chip hero-chip--3 hero-float hero-float--d1"><i class="bi bi-shield-check"></i></span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+        <!-- ==========================================================
+         ABOUT US (PHASE 3)
+         ========================================================== -->
+    <section id="about" class="section section--plain about" aria-labelledby="about-title">
+
+      <!-- Decorative background (aria-hidden) -->
+      <span class="deco-arc about-deco-arc about-deco-arc--left" aria-hidden="true"></span>
+      <span class="deco-arc about-deco-arc about-deco-arc--right" aria-hidden="true"></span>
+      <span class="deco-dots about-deco-dots about-deco-dots--tr" aria-hidden="true"></span>
+      <span class="deco-dots about-deco-dots about-deco-dots--bl" aria-hidden="true"></span>
+
+      <div class="container position-relative">
+
+        <div class="section-heading" data-aos="fade-up">
+          <h2 id="about-title" class="section-heading__title">Who We Are</h2>
+          <p class="section-heading__subtitle">A Bahawalpur technology company helping businesses grow online.</p>
+        </div>
+
+        <!-- ROW 1: story + statistics -->
+        <div class="row align-items-center gy-5 gx-xl-5">
+
+          <!-- LEFT: company story -->
+          <div class="col-lg-6" data-aos="fade-right">
+            <h3 class="about-subtitle">Technology solutions you can rely on</h3>
+
+            <p class="about-lead">
+              World Tech Codex is a technology solutions company based in Bahawalpur. We help
+              businesses build, grow and succeed in the digital world, delivering professional,
+              reliable and innovative solutions tailored to your needs.
+            </p>
+            <p>
+              Our expertise covers the full life of a website, from design and development to
+              maintenance, plus custom web applications and AI-powered automation.
+            </p>
+
+            <ul class="check-list list-unstyled my-4">
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Website &amp; e-commerce development</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>WordPress themes and plugins</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Python, AI and automation</li>
+            </ul>
+
+            <!-- Expandable extra copy (Bootstrap collapse; label swaps via CSS on aria-expanded) -->
+            <div class="collapse" id="aboutMore">
+              <p class="about-more">
+                <strong>How we work:</strong> we start with a short discovery call, agree a fixed
+                scope and price in writing, then design, build and launch in clear milestones.
+                After launch we stay on as your maintenance and support partner.
+              </p>
+            </div>
+
+            <button class="btn-wtc read-more-toggle" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#aboutMore"
+                    aria-expanded="false" aria-controls="aboutMore">
+              <span class="when-closed">Read More</span>
+              <span class="when-open">Read Less</span>
+              <i class="bi bi-chevron-down read-more-toggle__icon" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <!-- RIGHT: animated statistics (2 x 2) -->
+          <div class="col-lg-6">
+            <div class="stat-grid">
+              <div class="row g-3 g-md-4">
+
+                <!-- Stat 1: range. Animates 0 -> 10 with a fixed "2–" prefix -->
+                <div class="col-6" data-aos="fade-up" data-aos-delay="0">
+                  <div class="wtc-card wtc-card--hover stat-card">
+                    <span class="icon-tile stat-card__icon" aria-hidden="true"><i class="bi bi-people"></i></span>
+                    <p class="stat-card__value" aria-hidden="true">
+                      <span data-counter data-counter-prefix="2–" data-counter-target="10">2&ndash;10</span>
+                    </p>
+                    <span class="visually-hidden">2 to 10</span>
+                    <p class="stat-card__label">Team members</p>
+                  </div>
+                </div>
+
+                <!-- Stat 2: Core services (matches the 6 service cards built in Phase 4) -->
+                <div class="col-6" data-aos="fade-up" data-aos-delay="100">
+                  <div class="wtc-card wtc-card--hover stat-card">
+                    <span class="icon-tile stat-card__icon" aria-hidden="true"><i class="bi bi-grid-1x2"></i></span>
+                    <p class="stat-card__value" aria-hidden="true">
+                      <span data-counter data-counter-target="6">6</span>
+                    </p>
+                    <span class="visually-hidden">6</span>
+                    <p class="stat-card__label">Core services</p>
+                  </div>
+                </div>
+
+                <!-- Stat 3: percentage -->
+                <div class="col-6" data-aos="fade-up" data-aos-delay="200">
+                  <div class="wtc-card wtc-card--hover stat-card">
+                    <span class="icon-tile stat-card__icon" aria-hidden="true"><i class="bi bi-phone"></i></span>
+                    <p class="stat-card__value" aria-hidden="true">
+                      <span data-counter data-counter-suffix="%" data-counter-target="100">100%</span>
+                    </p>
+                    <span class="visually-hidden">100 percent</span>
+                    <p class="stat-card__label">Mobile responsive</p>
+                  </div>
+                </div>
+
+                <!-- Stat 4: "24/7". Animates 0 -> 24 with a fixed "/7" suffix -->
+                <div class="col-6" data-aos="fade-up" data-aos-delay="300">
+                  <div class="wtc-card wtc-card--hover stat-card">
+                    <span class="icon-tile stat-card__icon" aria-hidden="true"><i class="bi bi-headset"></i></span>
+                    <p class="stat-card__value" aria-hidden="true">
+                      <span data-counter data-counter-suffix="/7" data-counter-target="24">24/7</span>
+                    </p>
+                    <span class="visually-hidden">24 hours a day, 7 days a week</span>
+                    <p class="stat-card__label">Online support</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW 2: mission and vision -->
+        <div class="row g-4 mt-4 mt-lg-5">
+          <div class="col-md-6" data-aos="fade-up">
+            <article class="wtc-card wtc-card--hover info-card">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-bullseye"></i></span>
+              <div>
+                <h3 class="info-card__title">Our Mission</h3>
+                <p class="info-card__text">
+                  To give every business, big or small, a fast, professional and affordable online
+                  presence, with technology that is simple to use and built to grow.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <article class="wtc-card wtc-card--hover info-card">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-eye"></i></span>
+              <div>
+                <h3 class="info-card__title">Our Vision</h3>
+                <p class="info-card__text">
+                  To become the most trusted technology partner for businesses in Pakistan and
+                  beyond, known for quality, honesty and long-term support.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SERVICES (PHASE 4)
+         Each card: id (for deep links), data-service-icon (used by the modal),
+         and a <template class="service-details"> that fills the modal.
+         ========================================================== -->
+
+                       <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#service-web"><i class="bi bi-window-desktop" aria-hidden="true"></i>Web Design &amp; Development</a></li>
+                <li><a class="dropdown-item" href="#service-maintenance"><i class="bi bi-tools" aria-hidden="true"></i>Website Maintenance</a></li>
+                <li><a class="dropdown-item" href="#service-webapp"><i class="bi bi-braces" aria-hidden="true"></i>Web Application Development</a></li>
+                <li><a class="dropdown-item" href="#service-wordpress"><i class="bi bi-wordpress" aria-hidden="true"></i>WordPress Development</a></li>
+                <li><a class="dropdown-item" href="#service-ecommerce"><i class="bi bi-cart3" aria-hidden="true"></i>E-commerce Development</a></li>
+                <li><a class="dropdown-item" href="#service-marketing"><i class="bi bi-megaphone" aria-hidden="true"></i>Digital Marketing</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item dropdown-item--all" href="#services"><i class="bi bi-arrow-right" aria-hidden="true"></i>View All Services</a></li>
+              </ul>
+    <section id="services" class="section section--gradient services" aria-labelledby="services-title">
+
+      <!-- Decorative background (aria-hidden) -->
+      <span class="deco-arc services-deco-arc" aria-hidden="true"></span>
+      <span class="deco-dots services-deco-dots services-deco-dots--l" aria-hidden="true"></span>
+      <span class="deco-dots services-deco-dots services-deco-dots--r" aria-hidden="true"></span>
+
+      <div class="container position-relative">
+
+        <div class="section-heading" data-aos="fade-up">
+          <h2 id="services-title" class="section-heading__title">Our Services</h2>
+          <p class="section-heading__subtitle">Websites, maintenance and custom web applications, all under one roof.</p>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- 1. Web Design & Development -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <article id="service-web" class="wtc-card wtc-card--hover service-card" data-service-icon="bi-window-desktop">
+              <div class="service-card__media">
+                <img class="service-card__img" src="assets/images/services/web-design.svg"
+                     alt="Illustration of a website layout and colour palette" width="480" height="300" loading="lazy">
+                <span class="service-card__chip" aria-hidden="true"><i class="bi bi-window-desktop"></i></span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Web Design &amp; Development</h3>
+                <p class="service-card__text">Custom websites for every industry, from business and medical to education and restaurants. Each site is designed and coded from scratch.</p>
+                <div class="service-card__actions">
+                  <button type="button" class="btn-wtc btn-sm-wtc" data-bs-toggle="modal" data-bs-target="#serviceModal">Details<span class="visually-hidden"> about Web Design &amp; Development</span></button>
+                  <a href="#pricing" class="btn-wtc-outline btn-sm-wtc">Pricing<span class="visually-hidden"> for Web Design &amp; Development</span></a>
+                </div>
+              </div>
+              <template class="service-details">
+                <p>A website built around your brand and your customers, designed and coded from scratch so it is fast, secure and easy to grow.</p>
+                <h4 class="modal-subheading">What&rsquo;s included</h4>
+                <ul class="check-list list-unstyled">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Custom UI/UX design for desktop, tablet and mobile</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Clean, hand-written code with no bloated templates</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>SEO-ready structure and fast page loading</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Contact forms, maps and social integrations</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Handover and a short training session</li>
+                </ul>
+                <p class="modal-note"><strong>Best for:</strong> businesses, clinics, schools, restaurants and personal portfolios.</p>
+              </template>
+            </article>
+          </div>
+
+          <!-- 2. Website Maintenance -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article id="service-maintenance" class="wtc-card wtc-card--hover service-card" data-service-icon="bi-tools">
+              <div class="service-card__media">
+                <img class="service-card__img" src="assets/images/services/maintenance.svg"
+                     alt="Illustration of a monitored website with a security shield" width="480" height="300" loading="lazy">
+                <span class="service-card__chip" aria-hidden="true"><i class="bi bi-tools"></i></span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Website Maintenance</h3>
+                <p class="service-card__text">We keep your website secure, fast and up to date, so you can focus on running your business.</p>
+                <div class="service-card__actions">
+                  <button type="button" class="btn-wtc btn-sm-wtc" data-bs-toggle="modal" data-bs-target="#serviceModal">Details<span class="visually-hidden"> about Website Maintenance</span></button>
+                  <a href="#pricing" class="btn-wtc-outline btn-sm-wtc">Pricing<span class="visually-hidden"> for Website Maintenance</span></a>
+                </div>
+              </div>
+              <template class="service-details">
+                <p>Websites need regular care. Our maintenance plans protect your site and keep it performing after launch.</p>
+                <h4 class="modal-subheading">What&rsquo;s included</h4>
+                <ul class="check-list list-unstyled">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Security monitoring and software updates</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Scheduled off-site backups</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Uptime and speed checks</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Content changes and bug fixes</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>A short monthly health report</li>
+                </ul>
+                <p class="modal-note"><strong>Best for:</strong> any live website, whether we built it or not.</p>
+              </template>
+            </article>
+          </div>
+
+          <!-- 3. Web Application Development -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article id="service-webapp" class="wtc-card wtc-card--hover service-card" data-service-icon="bi-braces">
+              <div class="service-card__media">
+                <img class="service-card__img" src="assets/images/services/web-app.svg"
+                     alt="Illustration of a web application dashboard with charts" width="480" height="300" loading="lazy">
+                <span class="service-card__chip" aria-hidden="true"><i class="bi bi-braces"></i></span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Web Application Development</h3>
+                <p class="service-card__text">Custom software, dashboards and AI-powered automation built with Python and modern web tools.</p>
+                <div class="service-card__actions">
+                  <button type="button" class="btn-wtc btn-sm-wtc" data-bs-toggle="modal" data-bs-target="#serviceModal">Details<span class="visually-hidden"> about Web Application Development</span></button>
+                  <a href="#pricing" class="btn-wtc-outline btn-sm-wtc">Pricing<span class="visually-hidden"> for Web Application Development</span></a>
+                </div>
+              </div>
+              <template class="service-details">
+                <p>When an off-the-shelf tool does not fit, we build software around the way your business actually works.</p>
+                <h4 class="modal-subheading">What&rsquo;s included</h4>
+                <ul class="check-list list-unstyled">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Admin dashboards, portals and internal tools</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Python back-ends, databases and APIs</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>AI features and workflow automation</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Third-party integrations</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Secure login and role-based access</li>
+                </ul>
+                <p class="modal-note"><strong>Best for:</strong> teams that need custom tools, reports or automation.</p>
+              </template>
+            </article>
+          </div>
+
+          <!-- 4. WordPress Development -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <article id="service-wordpress" class="wtc-card wtc-card--hover service-card" data-service-icon="bi-wordpress">
+              <div class="service-card__media">
+                <img class="service-card__img" src="assets/images/services/wordpress.svg"
+                     alt="Illustration of a content editor with page blocks" width="480" height="300" loading="lazy">
+                <span class="service-card__chip" aria-hidden="true"><i class="bi bi-wordpress"></i></span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">WordPress Development</h3>
+                <p class="service-card__text">Custom themes, plugins and WordPress sites that are easy for you to edit and manage.</p>
+                <div class="service-card__actions">
+                  <button type="button" class="btn-wtc btn-sm-wtc" data-bs-toggle="modal" data-bs-target="#serviceModal">Details<span class="visually-hidden"> about WordPress Development</span></button>
+                  <a href="#pricing" class="btn-wtc-outline btn-sm-wtc">Pricing<span class="visually-hidden"> for WordPress Development</span></a>
+                </div>
+              </div>
+              <template class="service-details">
+                <p>A flexible content-managed website that you can update yourself, without touching code.</p>
+                <h4 class="modal-subheading">What&rsquo;s included</h4>
+                <ul class="check-list list-unstyled">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Custom themes built to your design</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Custom plugins for special features</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Page-builder setup for easy editing</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Speed, security and migration work</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Editor training for your team</li>
+                </ul>
+                <p class="modal-note"><strong>Best for:</strong> blogs, company sites and content-heavy websites.</p>
+              </template>
+            </article>
+          </div>
+
+          <!-- 5. E-commerce Development -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article id="service-ecommerce" class="wtc-card wtc-card--hover service-card" data-service-icon="bi-cart3">
+              <div class="service-card__media">
+                <img class="service-card__img" src="assets/images/services/ecommerce.svg"
+                     alt="Illustration of an online store with products and a shopping cart" width="480" height="300" loading="lazy">
+                <span class="service-card__chip" aria-hidden="true"><i class="bi bi-cart3"></i></span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">E-commerce Development</h3>
+                <p class="service-card__text">Online stores with secure checkout, easy product management and flexible payment options.</p>
+                <div class="service-card__actions">
+                  <button type="button" class="btn-wtc btn-sm-wtc" data-bs-toggle="modal" data-bs-target="#serviceModal">Details<span class="visually-hidden"> about E-commerce Development</span></button>
+                  <a href="#pricing" class="btn-wtc-outline btn-sm-wtc">Pricing<span class="visually-hidden"> for E-commerce Development</span></a>
+                </div>
+              </div>
+              <template class="service-details">
+                <p>Sell your products online with a store that is quick to browse, simple to manage and safe to pay on.</p>
+                <h4 class="modal-subheading">What&rsquo;s included</h4>
+                <ul class="check-list list-unstyled">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Product catalogue, categories and inventory</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Secure cart and checkout</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Local and international payment gateways</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Shipping rules and order notifications</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Sales analytics and reporting</li>
+                </ul>
+                <p class="modal-note"><strong>Best for:</strong> retailers, brands and anyone selling products online.</p>
+              </template>
+            </article>
+          </div>
+
+          <!-- 6. Digital Marketing -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article id="service-marketing" class="wtc-card wtc-card--hover service-card" data-service-icon="bi-megaphone">
+              <div class="service-card__media">
+                <img class="service-card__img" src="assets/images/services/marketing.svg"
+                     alt="Illustration of a megaphone and a growth chart" width="480" height="300" loading="lazy">
+                <span class="service-card__chip" aria-hidden="true"><i class="bi bi-megaphone"></i></span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Digital Marketing</h3>
+                <p class="service-card__text">SEO, social media and ad campaigns that bring the right visitors to your website.</p>
+                <div class="service-card__actions">
+                  <button type="button" class="btn-wtc btn-sm-wtc" data-bs-toggle="modal" data-bs-target="#serviceModal">Details<span class="visually-hidden"> about Digital Marketing</span></button>
+                  <a href="#pricing" class="btn-wtc-outline btn-sm-wtc">Pricing<span class="visually-hidden"> for Digital Marketing</span></a>
+                </div>
+              </div>
+              <template class="service-details">
+                <p>A beautiful website only helps if people find it. We help you reach and convert the right audience.</p>
+                <h4 class="modal-subheading">What&rsquo;s included</h4>
+                <ul class="check-list list-unstyled">
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>SEO audit and on-page optimisation</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Social media content and management</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Google and social ad campaigns</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Analytics setup and conversion tracking</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i>Clear monthly performance reports</li>
+                </ul>
+                <p class="modal-note"><strong>Best for:</strong> businesses that want more enquiries, leads or sales.</p>
+              </template>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+       <!-- ==========================================================
+         PRICING (PHASE 4)
+         Column order: DOM order is Simple, Most Popular, Standard.
+         Below lg the featured plan is shown first using Bootstrap `order-*`.
+         ========================================================== -->
+
+    <section id="pricing" class="section section--plain pricing" aria-labelledby="pricing-title">
+
+      <!-- Decorative background (aria-hidden) -->
+      <span class="deco-arc pricing-deco-arc" aria-hidden="true"></span>
+      <span class="deco-dots pricing-deco-dots pricing-deco-dots--l" aria-hidden="true"></span>
+      <span class="deco-dots pricing-deco-dots pricing-deco-dots--r" aria-hidden="true"></span>
+
+      <div class="container position-relative">
+
+        <div class="section-heading" data-aos="fade-up">
+          <h2 id="pricing-title" class="section-heading__title">Pricing: Web Design &amp; Development</h2>
+          <p class="section-heading__subtitle">Clear packages with a fixed scope. Your final price is confirmed in a written quote.</p>
+        </div>
+
+        <div class="row justify-content-center g-4 pricing-row">
+
+          <!-- PLAN 1: Simple -->
+          <div class="col-12 col-sm-10 col-md-8 col-lg-4 order-2 order-lg-1" data-aos="fade-up" data-aos-delay="0">
+            <article class="wtc-card wtc-card--hover plan-card" aria-labelledby="plan-simple">
+              <h3 id="plan-simple" class="plan-card__name">Simple</h3>
+              <p class="plan-card__price">
+                <span class="plan-card__amount">$150</span>
+                <span class="plan-card__period">one-time project</span>
+              </p>
+              <dl class="plan-features">
+                <div class="plan-features__row"><dt>Website Pages</dt><dd>4-6</dd></div>
+                <div class="plan-features__row"><dt>Logo</dt><dd>Free Text Logo</dd></div>
+                <div class="plan-features__row"><dt>Mobile Responsive</dt>
+                  <dd class="is-yes"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Included</span></dd></div>
+                <div class="plan-features__row"><dt>Website Design</dt><dd>Basic</dd></div>
+                <div class="plan-features__row"><dt>SEO Compatibility</dt>
+                  <dd class="is-no"><i class="bi bi-x-lg" aria-hidden="true"></i><span class="visually-hidden">Not included</span></dd></div>
+                <div class="plan-features__row"><dt>Complete Project</dt><dd>4 Weeks</dd></div>
+              </dl>
+              <a href="#contact" class="btn-wtc-outline w-100" data-quote-plan="Simple">Get a Quote<span class="visually-hidden"> for the Simple plan</span></a>
+            </article>
+          </div>
+
+          <!-- PLAN 2: Most Popular (featured) -->
+          <div class="col-12 col-sm-10 col-md-8 col-lg-4 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="100">
+            <article class="wtc-card wtc-card--hover plan-card plan-card--featured" aria-labelledby="plan-popular">
+              <span class="plan-card__badge"><i class="bi bi-star-fill" aria-hidden="true"></i>Most Popular</span>
+              <h3 id="plan-popular" class="plan-card__name">Most Popular</h3>
+              <p class="plan-card__price">
+                <span class="plan-card__amount">$299</span>
+                <span class="plan-card__period">one-time project</span>
+              </p>
+              <dl class="plan-features">
+                <div class="plan-features__row"><dt>Website Pages</dt><dd>7-10</dd></div>
+                <div class="plan-features__row"><dt>Logo</dt><dd>Logo Enhancement (Basic)</dd></div>
+                <div class="plan-features__row"><dt>Mobile Responsive</dt>
+                  <dd class="is-yes"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Included</span></dd></div>
+                <div class="plan-features__row"><dt>Website Design</dt><dd>Standard</dd></div>
+                <div class="plan-features__row"><dt>SEO Compatibility</dt>
+                  <dd class="is-yes"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Included</span></dd></div>
+                <div class="plan-features__row"><dt>Complete Project</dt><dd>6 Weeks</dd></div>
+              </dl>
+              <a href="#contact" class="btn-wtc w-100" data-quote-plan="Most Popular">Get a Quote<span class="visually-hidden"> for the Most Popular plan</span></a>
+            </article>
+          </div>
+
+          <!-- PLAN 3: Standard -->
+          <div class="col-12 col-sm-10 col-md-8 col-lg-4 order-3" data-aos="fade-up" data-aos-delay="200">
+            <article class="wtc-card wtc-card--hover plan-card" aria-labelledby="plan-standard">
+              <h3 id="plan-standard" class="plan-card__name">Standard</h3>
+              <p class="plan-card__price">
+                <span class="plan-card__amount">$699</span>
+                <span class="plan-card__period">one-time project</span>
+              </p>
+              <dl class="plan-features">
+                <div class="plan-features__row"><dt>Website Pages</dt><dd>11-20</dd></div>
+                <div class="plan-features__row"><dt>Logo</dt><dd>Logo Enhancement (Advance)</dd></div>
+                <div class="plan-features__row"><dt>Mobile Responsive</dt>
+                  <dd class="is-yes"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Included</span></dd></div>
+                <div class="plan-features__row"><dt>Website Design</dt><dd>Advance</dd></div>
+                <div class="plan-features__row"><dt>SEO Compatibility</dt>
+                  <dd class="is-yes"><i class="bi bi-check-lg" aria-hidden="true"></i><span class="visually-hidden">Included</span></dd></div>
+                <div class="plan-features__row"><dt>Complete Project</dt><dd>12 Weeks</dd></div>
+              </dl>
+              <a href="#contact" class="btn-wtc-outline w-100" data-quote-plan="Standard">Get a Quote<span class="visually-hidden"> for the Standard plan</span></a>
+            </article>
+          </div>
+        </div>
+
+        <p class="pricing-note" data-aos="fade-up">
+          <i class="bi bi-info-circle" aria-hidden="true"></i>
+          Prices are in USD and are starting points. We confirm your exact scope and price in writing before work begins.
+        </p>
+
+        <!-- See all pricing (reuses the .read-more-toggle label-swap pattern from Phase 3) -->
+        <div class="text-center mt-4" data-aos="fade-up">
+          <button class="btn-wtc-outline read-more-toggle" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#morePricing"
+                  aria-expanded="false" aria-controls="morePricing">
+            <span class="when-closed">See All Pricing</span>
+            <span class="when-open">Hide Other Pricing</span>
+            <i class="bi bi-chevron-down read-more-toggle__icon" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="collapse" id="morePricing">
+          <div class="wtc-card other-pricing">
+            <h3 class="other-pricing__title">Other services</h3>
+            <p class="other-pricing__intro">These depend on your needs, so we quote them per project or per month.</p>
+            <ul class="other-pricing__list">
+              <li class="other-pricing__item">
+                <span class="other-pricing__name"><i class="bi bi-tools" aria-hidden="true"></i>Website Maintenance</span>
+                <span class="other-pricing__basis">Monthly plan</span>
+                <a href="#contact" class="btn-wtc-outline btn-sm-wtc" data-quote-plan="Website Maintenance">Request a quote<span class="visually-hidden"> for Website Maintenance</span></a>
+              </li>
+              <li class="other-pricing__item">
+                <span class="other-pricing__name"><i class="bi bi-braces" aria-hidden="true"></i>Web Application Development</span>
+                <span class="other-pricing__basis">Per project</span>
+                <a href="#contact" class="btn-wtc-outline btn-sm-wtc" data-quote-plan="Web Application Development">Request a quote<span class="visually-hidden"> for Web Application Development</span></a>
+              </li>
+              <li class="other-pricing__item">
+                <span class="other-pricing__name"><i class="bi bi-wordpress" aria-hidden="true"></i>WordPress Development</span>
+                <span class="other-pricing__basis">Per project</span>
+                <a href="#contact" class="btn-wtc-outline btn-sm-wtc" data-quote-plan="WordPress Development">Request a quote<span class="visually-hidden"> for WordPress Development</span></a>
+              </li>
+              <li class="other-pricing__item">
+                <span class="other-pricing__name"><i class="bi bi-cart3" aria-hidden="true"></i>E-commerce Development</span>
+                <span class="other-pricing__basis">Per project</span>
+                <a href="#contact" class="btn-wtc-outline btn-sm-wtc" data-quote-plan="E-commerce Development">Request a quote<span class="visually-hidden"> for E-commerce Development</span></a>
+              </li>
+              <li class="other-pricing__item">
+                <span class="other-pricing__name"><i class="bi bi-megaphone" aria-hidden="true"></i>Digital Marketing</span>
+                <span class="other-pricing__basis">Monthly retainer</span>
+                <a href="#contact" class="btn-wtc-outline btn-sm-wtc" data-quote-plan="Digital Marketing">Request a quote<span class="visually-hidden"> for Digital Marketing</span></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+        <!-- ==========================================================
+         TEAM (PHASE 5)
+         To add a member: copy one <div class="col-12 col-sm-6 col-lg-3"> block.
+         Replace the portrait with a real photo (square, 400x400, WebP/JPG).
+         ========================================================== -->
+    <section id="team" class="section section--gradient team" aria-labelledby="team-title">
+
+      <!-- Decorative background (aria-hidden) -->
+      <span class="deco-arc team-deco-arc" aria-hidden="true"></span>
+      <span class="deco-dots team-deco-dots team-deco-dots--l" aria-hidden="true"></span>
+      <span class="deco-dots team-deco-dots team-deco-dots--r" aria-hidden="true"></span>
+
+      <div class="container position-relative">
+
+        <div class="section-heading" data-aos="fade-up">
+          <h2 id="team-title" class="section-heading__title">Meet Our Team</h2>
+          <p class="section-heading__subtitle">The people behind every project we deliver.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+          <!-- Member 1 -->
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+            <article class="wtc-card wtc-card--hover team-card">
+              <div class="team-card__photo">
+                <div class="team-card__frame">
+                  <img class="team-card__img" src="assets/images/team/saad-durrani.svg"
+                       alt="Portrait of Saad Durrani" width="400" height="400" loading="lazy">
+                </div>
+              </div>
+              <div class="team-card__label">
+                <h3 class="team-card__name">Saad Durrani</h3>
+                <p class="team-card__role">Founder &amp; CEO</p>
+              </div>
+              <ul class="team-card__social" aria-label="Saad Durrani on social media">
+                <li><a class="social-link social-link--sm" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Saad Durrani on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Saad Durrani on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Saad Durrani on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <article class="wtc-card wtc-card--hover team-card">
+              <div class="team-card__photo">
+                <div class="team-card__frame">
+                  <img class="team-card__img" src="assets/images/team/halima-sadia.svg"
+                       alt="Portrait of Halima Sadia" width="400" height="400" loading="lazy">
+                </div>
+              </div>
+              <div class="team-card__label">
+                <h3 class="team-card__name">Halima Sadia</h3>
+                <p class="team-card__role">Manager</p>
+              </div>
+              <ul class="team-card__social" aria-label="Halima Sadia on social media">
+                <li><a class="social-link social-link--sm" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Halima Sadia on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Halima Sadia on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Halima Sadia on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+            <article class="wtc-card wtc-card--hover team-card">
+              <div class="team-card__photo">
+                <div class="team-card__frame">
+                  <img class="team-card__img" src="assets/images/team/wisdom-clement.svg"
+                       alt="Portrait of Wisdom Clement" width="400" height="400" loading="lazy">
+                </div>
+              </div>
+              <div class="team-card__label">
+                <h3 class="team-card__name">Wisdom Clement</h3>
+                <p class="team-card__role">Web Developer</p>
+              </div>
+              <ul class="team-card__social" aria-label="Wisdom Clement on social media">
+                <li><a class="social-link social-link--sm" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Wisdom Clement on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="Wisdom Clement on GitHub"><i class="bi bi-github" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Wisdom Clement on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Member 4 (name is a placeholder: the reference shows only the role) -->
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <article class="wtc-card wtc-card--hover team-card">
+              <div class="team-card__photo">
+                <div class="team-card__frame">
+                  <img class="team-card__img" src="assets/images/team/seo-specialist.svg"
+                       alt="Portrait of Ali Raza" width="400" height="400" loading="lazy">
+                </div>
+              </div>
+              <div class="team-card__label">
+                <h3 class="team-card__name">Ali Raza</h3>
+                <p class="team-card__role">SEO Specialist</p>
+              </div>
+              <ul class="team-card__social" aria-label="Ali Raza on social media">
+                <li><a class="social-link social-link--sm" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Ali Raza on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Ali Raza on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+                <li><a class="social-link social-link--sm" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Ali Raza on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- See More (reuses the .read-more-toggle label swap from Phase 3) -->
+        <div class="text-center mt-5" data-aos="fade-up">
+          <button class="btn-wtc-outline read-more-toggle" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#moreTeam"
+                  aria-expanded="false" aria-controls="moreTeam">
+            <span class="when-closed">See More</span>
+            <span class="when-open">Show Less</span>
+            <i class="bi bi-chevron-down read-more-toggle__icon" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- The wrapper's padding (not a margin) keeps the collapse animation smooth -->
+        <div class="collapse" id="moreTeam">
+          <div class="pt-4">
+            <div class="wtc-card cta-panel">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-people"></i></span>
+              <div class="cta-panel__text">
+                <h3 class="cta-panel__title">We&rsquo;re growing</h3>
+                <p class="cta-panel__desc">We are always looking for talented developers, designers and marketers who care about quality. Send us your details and tell us how you would like to contribute.</p>
+              </div>
+              <a href="#contact" class="btn-wtc btn-sm-wtc" data-quote-plan="Join the Team">
+                <i class="bi bi-briefcase" aria-hidden="true"></i> Apply Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+        <!-- ==========================================================
+         PORTFOLIO (PHASE 5)
+         To add a project: copy one <div class="col-md-6 col-lg-4"> block,
+         then change the image, title, URL, tags and description.
+         ========================================================== -->
+    <section id="portfolio" class="section section--plain portfolio" aria-labelledby="portfolio-title">
+
+      <!-- Decorative background (aria-hidden) -->
+      <span class="deco-arc portfolio-deco-arc" aria-hidden="true"></span>
+      <span class="deco-dots portfolio-deco-dots portfolio-deco-dots--l" aria-hidden="true"></span>
+      <span class="deco-dots portfolio-deco-dots portfolio-deco-dots--r" aria-hidden="true"></span>
+
+      <div class="container position-relative">
+
+        <div class="section-heading" data-aos="fade-up">
+          <h2 id="portfolio-title" class="section-heading__title">Our Recent Work</h2>
+          <p class="section-heading__subtitle">A few of the websites we have built for our clients.</p>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <article class="wtc-card wtc-card--hover portfolio-card">
+              <!-- Decorative duplicate of the button below, so it is hidden from keyboard and screen readers -->
+              <a class="portfolio-card__media" href="https://thecryptoairdrop.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img class="portfolio-card__img" src="assets/images/portfolio/crypto-airdrop.svg"
+                     alt="" width="640" height="400" loading="lazy">
+                <span class="portfolio-card__overlay"><span class="portfolio-card__overlay-btn"><i class="bi bi-box-arrow-up-right"></i></span></span>
+              </a>
+              <div class="portfolio-card__body">
+                <ul class="portfolio-card__tags" aria-label="Project type">
+                  <li>Web Design</li><li>Content Site</li>
+                </ul>
+                <h3 class="portfolio-card__title">The Crypto Airdrop</h3>
+                <p class="portfolio-card__url"><i class="bi bi-link-45deg" aria-hidden="true"></i>thecryptoairdrop.com</p>
+                <p class="portfolio-card__text">A clean, content-focused website that explains crypto airdrops to beginners, built for fast loading and easy reading.</p>
+                <a href="https://thecryptoairdrop.com" class="btn-wtc-outline btn-sm-wtc align-self-start" target="_blank" rel="noopener noreferrer">
+                  View Website <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden">: The Crypto Airdrop (opens in a new tab)</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="wtc-card wtc-card--hover portfolio-card">
+              <a class="portfolio-card__media" href="https://homedecorcozy.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img class="portfolio-card__img" src="assets/images/portfolio/home-decor-cozy.svg"
+                     alt="" width="640" height="400" loading="lazy">
+                <span class="portfolio-card__overlay"><span class="portfolio-card__overlay-btn"><i class="bi bi-box-arrow-up-right"></i></span></span>
+              </a>
+              <div class="portfolio-card__body">
+                <ul class="portfolio-card__tags" aria-label="Project type">
+                  <li>Web Design</li><li>Lifestyle</li>
+                </ul>
+                <h3 class="portfolio-card__title">Home Decor Cozy</h3>
+                <p class="portfolio-card__url"><i class="bi bi-link-45deg" aria-hidden="true"></i>homedecorcozy.com</p>
+                <p class="portfolio-card__text">A warm, image-led home decor website with an inviting layout that helps visitors browse ideas and inspiration.</p>
+                <a href="https://homedecorcozy.com" class="btn-wtc-outline btn-sm-wtc align-self-start" target="_blank" rel="noopener noreferrer">
+                  View Website <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden">: Home Decor Cozy (opens in a new tab)</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="wtc-card wtc-card--hover portfolio-card">
+              <a class="portfolio-card__media" href="https://homecharmdecors.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img class="portfolio-card__img" src="assets/images/portfolio/home-charm-decors.svg"
+                     alt="" width="640" height="400" loading="lazy">
+                <span class="portfolio-card__overlay"><span class="portfolio-card__overlay-btn"><i class="bi bi-box-arrow-up-right"></i></span></span>
+              </a>
+              <div class="portfolio-card__body">
+                <ul class="portfolio-card__tags" aria-label="Project type">
+                  <li>Web Design</li><li>FAQ &amp; Support</li>
+                </ul>
+                <h3 class="portfolio-card__title">Home Charm Decors</h3>
+                <p class="portfolio-card__url"><i class="bi bi-link-45deg" aria-hidden="true"></i>homecharmdecors.com</p>
+                <p class="portfolio-card__text">A tidy, easy-to-navigate decor website with a clear FAQ section that answers customer questions quickly.</p>
+                <a href="https://homecharmdecors.com" class="btn-wtc-outline btn-sm-wtc align-self-start" target="_blank" rel="noopener noreferrer">
+                  View Website <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden">: Home Charm Decors (opens in a new tab)</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- View All Work -->
+        <div class="text-center mt-5" data-aos="fade-up">
+          <button class="btn-wtc-outline read-more-toggle" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#moreWork"
+                  aria-expanded="false" aria-controls="moreWork">
+            <span class="when-closed">View All Work</span>
+            <span class="when-open">Hide</span>
+            <i class="bi bi-chevron-down read-more-toggle__icon" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="collapse" id="moreWork">
+          <div class="pt-4">
+            <div class="wtc-card cta-panel">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-collection"></i></span>
+              <div class="cta-panel__text">
+                <h3 class="cta-panel__title">Want to see more?</h3>
+                <p class="cta-panel__desc">We have more projects across different industries. Ask us and we&rsquo;ll share case studies and client references that match your business.</p>
+              </div>
+              <a href="#contact" class="btn-wtc btn-sm-wtc" data-quote-plan="Portfolio Request">
+                Request Portfolio <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+     H. CONTACT
+     ===================================================================== -->
+<section id="contact" class="section section--gradient contact" aria-labelledby="contact-title">
+  <span class="deco-dots contact-deco-dots" aria-hidden="true"></span>
+
+  <div class="container position-relative">
+
+    <header class="section-heading text-center" data-aos="fade-up">
+      <h2 class="section-heading__title" id="contact-title">
+        Let's talk about <span class="text-gradient">your project</span>
+      </h2>
+      <p class="section-heading__subtitle">
+        Have an idea, a question or a project in mind? Reach out through any channel
+        below, or send us a message and we'll get back to you.
+      </p>
+    </header>
+
+    <div class="row g-4 g-xl-5 align-items-start">
+
+      <!-- ============ LEFT: contact details ============ -->
+      <div class="col-12 col-lg-5" data-aos="fade-up">
+        <div class="contact-aside">
+          <h3 class="contact-subtitle">Get in touch</h3>
+          <p class="contact-aside__intro">
+            Prefer to talk directly? Call, message us on WhatsApp or drop us an email.
+          </p>
+
+          <ul class="contact-info list-unstyled">
+            <li>
+              <a class="wtc-card wtc-card--hover contact-card" href="tel:+8801893311951">
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-telephone-fill"></i></span>
+                <span class="contact-card__body">
+                  <span class="contact-card__label">Phone</span>
+                  <span class="contact-card__value">+880 1893311951</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a class="wtc-card wtc-card--hover contact-card"
+                 href="https://wa.me/923233527130?text=Hello%20World%20Tech%20Codex%2C%20I%27d%20like%20to%20discuss%20a%20project."
+                 target="_blank" rel="noopener noreferrer">
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>
+                <span class="contact-card__body">
+                  <span class="contact-card__label">WhatsApp</span>
+                  <span class="contact-card__value">+880 1893311951</span>
+                </span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="wtc-card wtc-card--hover contact-card" href="mailto:worldtechcodex@gmail.com">
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-envelope-fill"></i></span>
+                <span class="contact-card__body">
+                  <span class="contact-card__label">Email</span>
+                  <span class="contact-card__value">websofteko@gmail.com</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a class="wtc-card wtc-card--hover contact-card"
+                 href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka%2C%20Dhaka%2C%20Bangladesh"
+                 target="_blank" rel="noopener noreferrer">
+                <span class="icon-tile" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></span>
+                <span class="contact-card__body">
+                  <span class="contact-card__label">Address</span>
+                  <span class="contact-card__value">Dhaka, Bangladesh</span>
+                </span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="contact-social">
+            <p class="contact-social__label">Follow us</p>
+            <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+              <li><a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+              <li><a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+              <li><a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+              <li><a class="social-link" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+              <li><a class="social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+
+          <a href="#contact-form" class="btn-wtc btn-lg-wtc btn-block-mobile contact-apply"
+             data-quote-plan="Project Application">
+              Apply Now <i class="bi bi-arrow-right" ></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- =====================================================================
+     I. FOOTER (standalone: styles live in assets/css/footer.css)
+     ===================================================================== -->
+<footer id="site-footer" class="ft">
+  <div class="ft__inner">
+
+    <div class="ft__grid">
+
+      <!-- Column 1: brand -->
+      <div class="ft__col ft__col--brand">
+        <a href="#home" class="ft__brand" aria-label="World Tech Codex, back to top of page">
+          <img src="assets/images/logo-mark.png" alt="" width="95" height="95" loading="lazy" decoding="async">
+          <span class="ft__brand-name">Best IT Solutions</span>
+        </a>
+        <p class="ft__desc">Websites, web applications and AI solutions for growing businesses.</p>
+        <ul class="ft__social">
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="World Tech Codex on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2: company -->
+      <nav class="ft__col" aria-label="Footer: company">
+        <h2 class="ft__title">Company</h2>
+        <ul class="ft__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: services -->
+      <nav class="ft__col" aria-label="Footer: services">
+        <h2 class="ft__title">Services</h2>
+        <ul class="ft__links">
+          <li><a href="#service-web">Web Design &amp; Development</a></li>
+          <li><a href="#service-maintenance">Web Maintenance</a></li>
+          <li><a href="#service-webapp">Web Application</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 4: contact -->
+      <div class="ft__col ft__col--contact">
+        <h2 class="ft__title">Get in touch</h2>
+        <ul class="ft__contact">
+          <li><i class="bi bi-telephone-fill" aria-hidden="true"></i><a href="tel:+8801893311951">+880 1738638600</a></li>
+          <li><i class="bi bi-whatsapp" aria-hidden="true"></i><a href="https://wa.me/8801893311951" target="_blank" rel="noopener noreferrer">WhatsApp us<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><i class="bi bi-envelope-fill" aria-hidden="true"></i><a href="mailto:golamrasul2005@gmail.com">golamrasul2005@gmail.com</a></li>
+          <li><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>Dhaka, Bangladesh</span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="ft__bottom">
+      <p class="ft__copy">&copy; <span data-current-year>2026</span> Websofteko. All rights reserved.</p>
+      <ul class="ft__legal">
+        <li><button type="button" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy Policy</button></li>
+        <li><button type="button" data-bs-toggle="modal" data-bs-target="#termsModal">Terms &amp; Conditions</button></li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+<!-- Back-to-top button (toggled by initBackToTop) -->
+<button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">
+  <i class="bi bi-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- =====================================================================
+     LEGAL MODALS (template text: have it reviewed before launch)
+     ===================================================================== -->
+<div class="modal fade wtc-modal" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="privacyModalLabel">Privacy Policy</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>This policy explains how World Tech Codex handles the information you share with us through this website.</p>
+
+        <h3 class="modal-subheading">Information we collect</h3>
+        <p>When you use our contact form we collect the details you enter: your name, email address, phone number (optional), subject and message.</p>
+
+        <h3 class="modal-subheading">How we use it</h3>
+        <p>We use this information only to respond to your enquiry, prepare quotes and manage our working relationship with you.</p>
+
+        <h3 class="modal-subheading">Sharing</h3>
+        <p>We do not sell your personal information. We may share it with service providers that help us operate this website or deliver email, under appropriate confidentiality obligations, or where the law requires it.</p>
+
+        <h3 class="modal-subheading">Third-party content</h3>
+        <p>This site embeds Google Maps and links to social networks and WhatsApp. These services have their own privacy policies and may collect data when you interact with them.</p>
+
+        <h3 class="modal-subheading">Retention and security</h3>
+        <p>We keep enquiries only as long as needed to handle them and take reasonable steps to protect the information we hold.</p>
+
+        <h3 class="modal-subheading">Your choices</h3>
+        <p>You may ask us to access, correct or delete your information at any time by emailing <a href="mailto:worldtechcodex@gmail.com">worldtechcodex@gmail.com</a>.</p>
+
+        <p class="modal-note">Template text for demonstration. Review it with a qualified professional before publishing.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-wtc-outline btn-sm-wtc" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade wtc-modal" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="termsModalLabel">Terms &amp; Conditions</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>By using this website you agree to the following terms.</p>
+
+        <h3 class="modal-subheading">Use of this website</h3>
+        <p>The content on this site is provided for general information about World Tech Codex and its services. You agree not to misuse the site or attempt to disrupt its operation.</p>
+
+        <h3 class="modal-subheading">Quotes and pricing</h3>
+        <p>Prices shown are starting points in USD and do not form a binding offer. Final scope, timeline and cost are agreed in a written quote or contract.</p>
+
+        <h3 class="modal-subheading">Intellectual property</h3>
+        <p>Unless stated otherwise, the design, text, logos and code on this site belong to World Tech Codex and may not be copied or reused without permission.</p>
+
+        <h3 class="modal-subheading">Third-party links</h3>
+        <p>We are not responsible for the content or practices of external websites we link to.</p>
+
+        <h3 class="modal-subheading">Limitation of liability</h3>
+        <p>To the extent permitted by law, World Tech Codex is not liable for any loss arising from the use of, or inability to use, this website.</p>
+
+        <h3 class="modal-subheading">Changes</h3>
+        <p>We may update these terms from time to time. Continued use of the site means you accept the updated terms.</p>
+
+        <h3 class="modal-subheading">Contact</h3>
+        <p>Questions about these terms? Email <a href="mailto:worldtechcodex@gmail.com">worldtechcodex@gmail.com</a>.</p>
+
+        <p class="modal-note">Template text for demonstration. Review it with a qualified professional before publishing.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-wtc-outline btn-sm-wtc" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+  
+  <!-- ============================================================
+       VENDOR JS (deferred so they never block rendering)
+       ============================================================ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+  
+
+  <!-- PROJECT JS (deferred scripts run in order, so Bootstrap is ready first) -->
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>

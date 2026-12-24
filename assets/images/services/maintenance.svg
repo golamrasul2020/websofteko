@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E3E8FF"/><stop offset="1" stop-color="#F7F9FF"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4169E1"/><stop offset="1" stop-color="#172B85"/></linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <circle cx="70" cy="50" r="90" fill="#4169E1" opacity=".08"/>
+  <circle cx="440" cy="270" r="80" fill="#4169E1" opacity=".08"/>
+  <!-- Monitor -->
+  <rect x="90" y="46" width="260" height="170" rx="14" fill="#fff" stroke="#E5EAF5" stroke-width="2"/>
+  <rect x="104" y="60" width="232" height="142" rx="8" fill="#F0F3FF"/>
+  <rect x="200" y="216" width="40" height="20" fill="#CBD5F5"/>
+  <rect x="165" y="234" width="110" height="10" rx="5" fill="#CBD5F5"/>
+  <!-- Status rows -->
+  <g fill="#fff"><rect x="118" y="74" width="204" height="30" rx="8"/><rect x="118" y="112" width="204" height="30" rx="8"/><rect x="118" y="150" width="204" height="30" rx="8"/></g>
+  <g fill="#1FA971"><circle cx="136" cy="89" r="6"/><circle cx="136" cy="127" r="6"/><circle cx="136" cy="165" r="6"/></g>
+  <g fill="#C9D4FF"><rect x="154" y="85" width="100" height="8" rx="4"/><rect x="154" y="123" width="80" height="8" rx="4"/><rect x="154" y="161" width="116" height="8" rx="4"/></g>
+  <g fill="#E3E8FF"><rect x="276" y="83" width="34" height="12" rx="6"/><rect x="276" y="121" width="34" height="12" rx="6"/><rect x="276" y="159" width="34" height="12" rx="6"/></g>
+  <!-- Gear (thick dashed ring = teeth) -->
+  <g transform="translate(388 84)">
+    <circle r="34" fill="none" stroke="#4169E1" stroke-width="14" stroke-dasharray="9 8.8"/>
+    <circle r="29" fill="url(#ac)"/>
+    <circle r="12" fill="#fff"/>
+  </g>
+  <!-- Shield -->
+  <g transform="translate(330 192)">
+    <path d="M0 -34 L28 -23 V6 C28 24 13 35 0 42 C-13 35 -28 24 -28 6 V-23 Z" fill="url(#ac)" stroke="#fff" stroke-width="4"/>
+    <path d="M-12 3 L-3 13 L13 -9" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

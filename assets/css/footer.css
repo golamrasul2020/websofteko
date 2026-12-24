@@ -1,0 +1,221 @@
+/* ==========================================================================
+   FOOTER (standalone)  |  World Tech Codex
+   Self-contained: own class names (ft-*), own fallbacks for colours.
+   Phones: brand + contact full width, 2 link lists side by side
+   Tablet: brand on top + 3 columns   |   Desktop: 4 columns
+   ========================================================================== */
+
+.ft {
+  display: block;
+  position: relative;
+  width: 100%;
+  clear: both;
+  padding: clamp(3rem, 6vw, 4.5rem) 0 0;
+  background: linear-gradient(180deg, #d5e6f1 0%, var(--wtc-bg, #c4cde7) 100%);
+  border-top: 1px solid var(--wtc-border, #E5EAF5);
+  color: var(--wtc-text, #606779);
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: .94rem;
+  font-style: normal;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.ft *,
+.ft *::before,
+.ft *::after { box-sizing: border-box; }
+
+.ft ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ft a { text-decoration: none; }
+
+.ft__inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ---------- Grid ---------- */
+.ft__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));   /* phones */
+  gap: 2rem 1.25rem;
+}
+.ft__col { min-width: 0; }
+.ft__col--brand,
+.ft__col--contact { grid-column: 1 / -1; }
+
+@media (min-width: 576px) {                           /* tablet */
+  .ft__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem 1.5rem;
+  }
+  .ft__col--contact { grid-column: auto; }
+}
+
+@media (min-width: 992px) {                           /* desktop */
+  .ft__grid {
+    grid-template-columns: 1.6fr 1fr 1.3fr 1.6fr;
+    gap: 2rem 2.5rem;
+  }
+  .ft__col--brand { grid-column: auto; }
+}
+
+/* ---------- Brand ---------- */
+.ft__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: 1rem;
+}
+.ft__brand img {
+  display: block;
+  width: 95px;
+  height: 95px;
+  flex: 0 0 95px;
+}
+.ft__brand-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--wtc-navy, #172B85);
+}
+.ft__desc {
+  max-width: 34ch;
+  margin: 0 0 1.25rem;
+}
+
+/* ---------- Social icons (fixed-size circles) ---------- */
+.ft__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.ft__social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--wtc-border, #E5EAF5);
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--wtc-navy, #172B85);
+  font-size: 1.05rem;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.ft__social a:hover {
+  background: var(--wtc-navy, #172B85);
+  border-color: var(--wtc-navy, #172B85);
+  color: #ffffff;
+}
+
+/* ---------- Column titles ---------- */
+.ft__title {
+  position: relative;
+  margin: 0 0 1.25rem;
+  padding: 0 0 .75rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--wtc-navy, #172B85);
+}
+.ft__title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 32px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--wtc-accent, #4169E1);
+}
+
+/* ---------- Link lists ---------- */
+.ft__links,
+.ft__contact {
+  display: grid;
+  gap: .7rem;
+}
+.ft__links a,
+.ft__contact a {
+  color: inherit;
+  transition: color .2s ease, transform .2s ease;
+}
+.ft__links a { display: inline-block; }
+.ft__links a:hover,
+.ft__contact a:hover { color: var(--wtc-navy, #172B85); }
+
+.ft__contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  overflow-wrap: anywhere;
+}
+.ft__contact i {
+  flex: 0 0 auto;
+  margin-top: .25rem;
+  color: var(--wtc-accent, #4169E1);
+}
+
+/* ---------- Bottom bar ---------- */
+.ft__bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .75rem;
+  margin-top: clamp(2rem, 5vw, 3rem);
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--wtc-border, #E5EAF5);
+  font-size: .875rem;
+}
+.ft__copy { margin: 0; }
+.ft__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+}
+.ft__legal button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: color .2s ease;
+}
+.ft__legal button:hover {
+  color: var(--wtc-navy, #172B85);
+  text-decoration: underline;
+}
+
+@media (min-width: 576px) {
+  .ft__bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* ---------- Keyboard focus ---------- */
+.ft a:focus-visible,
+.ft button:focus-visible {
+  outline: 2px solid var(--wtc-accent, #4169E1);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.ft__social a:focus-visible { border-radius: 50%; }
+
+/* ---------- Hover motion (hover devices only, never with reduced motion) ---------- */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .ft__links a:hover { transform: translateX(4px); }
+}

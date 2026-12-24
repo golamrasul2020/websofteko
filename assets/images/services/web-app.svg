@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E3E8FF"/><stop offset="1" stop-color="#F7F9FF"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#172B85"/><stop offset="1" stop-color="#4169E1"/></linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <circle cx="430" cy="40" r="90" fill="#4169E1" opacity=".08"/>
+  <circle cx="40" cy="280" r="80" fill="#4169E1" opacity=".08"/>
+  <!-- App window -->
+  <rect x="50" y="40" width="380" height="220" rx="14" fill="#fff" stroke="#E5EAF5" stroke-width="2"/>
+  <path d="M64 40h56v220H64a14 14 0 0 1-14-14V54a14 14 0 0 1 14-14z" fill="#172B85"/>
+  <g fill="#fff"><rect x="66" y="58" width="24" height="24" rx="7" opacity=".95"/><rect x="66" y="98" width="24" height="8" rx="4" opacity=".5"/><rect x="66" y="118" width="24" height="8" rx="4" opacity=".5"/><rect x="66" y="138" width="24" height="8" rx="4" opacity=".5"/></g>
+  <!-- KPI cards -->
+  <g fill="#F0F3FF"><rect x="134" y="56" width="84" height="48" rx="10"/><rect x="226" y="56" width="84" height="48" rx="10"/><rect x="318" y="56" width="100" height="48" rx="10"/></g>
+  <g fill="#C9D4FF"><rect x="144" y="66" width="34" height="6" rx="3"/><rect x="236" y="66" width="34" height="6" rx="3"/><rect x="328" y="66" width="34" height="6" rx="3"/></g>
+  <g fill="#172B85"><rect x="144" y="80" width="54" height="12" rx="4"/><rect x="236" y="80" width="46" height="12" rx="4"/><rect x="328" y="80" width="60" height="12" rx="4"/></g>
+  <!-- Bar chart -->
+  <rect x="134" y="116" width="184" height="130" rx="10" fill="#F7F9FF" stroke="#E5EAF5"/>
+  <g fill="url(#ac)">
+    <rect x="150" y="202" width="16" height="30" rx="4"/><rect x="174" y="184" width="16" height="48" rx="4"/>
+    <rect x="198" y="194" width="16" height="38" rx="4"/><rect x="222" y="170" width="16" height="62" rx="4"/>
+    <rect x="246" y="180" width="16" height="52" rx="4"/><rect x="270" y="156" width="16" height="76" rx="4"/>
+    <rect x="294" y="140" width="16" height="92" rx="4"/>
+  </g>
+  <polyline points="158,192 182,174 206,182 230,158 254,166 278,142 302,128" fill="none" stroke="#FFC857" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Donut -->
+  <rect x="330" y="116" width="88" height="130" rx="10" fill="#F7F9FF" stroke="#E5EAF5"/>
+  <g transform="translate(374 164) rotate(-90)" fill="none" stroke-width="12">
+    <circle r="26" stroke="#E3E8FF"/>
+    <circle r="26" stroke="#4169E1" stroke-dasharray="110 163.4" stroke-linecap="round"/>
+  </g>
+  <g fill="#C9D4FF"><rect x="344" y="212" width="60" height="6" rx="3"/><rect x="344" y="226" width="40" height="6" rx="3"/></g>
+</svg>

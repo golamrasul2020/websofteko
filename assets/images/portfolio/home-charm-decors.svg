@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Preview of the Home Charm Decors website">
+  <rect width="640" height="400" fill="#FFFFFF"/>
+  <!-- nav -->
+  <rect x="28" y="18" width="70" height="16" rx="8" fill="#B8714A"/>
+  <g fill="#D9D9E3"><rect x="400" y="22" width="40" height="8" rx="4"/><rect x="454" y="22" width="40" height="8" rx="4"/><rect x="508" y="22" width="40" height="8" rx="4"/><rect x="562" y="22" width="40" height="8" rx="4"/></g>
+  <rect y="52" width="640" height="1" fill="#EEEEF4"/>
+  <!-- heading -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" text-anchor="middle">
+    <text x="320" y="118" fill="#2A2A3A">Your Questions,</text><text x="320" y="158" fill="#BDBDCB">Our Clarity.</text>
+  </g>
+  <rect x="190" y="176" width="260" height="7" rx="3.5" fill="#E4E4EC"/><rect x="230" y="192" width="180" height="7" rx="3.5" fill="#E4E4EC"/>
+  <!-- FAQ rows -->
+  <text x="120" y="232" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="12" fill="#2A2A3A">General FAQs</text>
+  <g fill="#fff" stroke="#E4E4EC" stroke-width="2"><rect x="120" y="244" width="400" height="38" rx="10"/><rect x="120" y="292" width="400" height="38" rx="10"/><rect x="120" y="340" width="400" height="38" rx="10"/></g>
+  <g fill="#C9C9D6"><rect x="138" y="259" width="190" height="8" rx="4"/><rect x="138" y="307" width="230" height="8" rx="4"/><rect x="138" y="355" width="160" height="8" rx="4"/></g>
+  <g fill="none" stroke="#9AA3B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M494 260l6 6 6-6"/><path d="M494 308l6 6 6-6"/><path d="M494 356l6 6 6-6"/>
+  </g>
+</svg>

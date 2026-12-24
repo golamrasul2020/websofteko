@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Preview of The Crypto Airdrop website">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F9FF"/><stop offset="1" stop-color="#E3E8FF"/></linearGradient></defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <!-- nav -->
+  <rect width="640" height="52" fill="#fff"/><rect y="52" width="640" height="1" fill="#E5EAF5"/>
+  <rect x="28" y="18" width="96" height="16" rx="8" fill="#172B85"/>
+  <g fill="#C9D4FF"><rect x="350" y="21" width="44" height="10" rx="5"/><rect x="410" y="21" width="44" height="10" rx="5"/><rect x="470" y="21" width="44" height="10" rx="5"/></g>
+  <rect x="540" y="14" width="72" height="24" rx="12" fill="#4169E1"/>
+  <!-- hero -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" fill="#172B85">
+    <text x="40" y="128">Your guide to</text><text x="40" y="164">crypto airdrops</text>
+  </g>
+  <rect x="40" y="184" width="250" height="8" rx="4" fill="#C9D4FF"/><rect x="40" y="200" width="200" height="8" rx="4" fill="#C9D4FF"/>
+  <rect x="40" y="226" width="120" height="36" rx="18" fill="#172B85"/><rect x="62" y="241" width="76" height="7" rx="3.5" fill="#fff"/>
+  <!-- coins -->
+  <circle cx="470" cy="150" r="64" fill="#FFC857"/><circle cx="470" cy="150" r="50" fill="none" stroke="#F5A623" stroke-width="5"/>
+  <text x="470" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="54" fill="#F5A623">B</text>
+  <circle cx="568" cy="92" r="28" fill="#4169E1"/><circle cx="568" cy="92" r="19" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>
+  <circle cx="396" cy="236" r="32" fill="#7C9BFF"/><circle cx="396" cy="236" r="22" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>
+  <!-- steps -->
+  <g fill="#fff" stroke="#E5EAF5" stroke-width="2"><rect x="40" y="296" width="170" height="80" rx="14"/><rect x="235" y="296" width="170" height="80" rx="14"/><rect x="430" y="296" width="170" height="80" rx="14"/></g>
+  <g fill="#E3E8FF"><circle cx="68" cy="324" r="14"/><circle cx="263" cy="324" r="14"/><circle cx="458" cy="324" r="14"/></g>
+  <g fill="#172B85"><rect x="60" y="321" width="16" height="6" rx="3"/><rect x="255" y="321" width="16" height="6" rx="3"/><rect x="450" y="321" width="16" height="6" rx="3"/></g>
+  <g fill="#C9D4FF"><rect x="56" y="348" width="120" height="7" rx="3.5"/><rect x="251" y="348" width="120" height="7" rx="3.5"/><rect x="446" y="348" width="120" height="7" rx="3.5"/></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Illustrated portrait of a woman wearing a blue hijab">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F9FF"/><stop offset="1" stop-color="#C9D4FF"/></linearGradient></defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="70" cy="70" r="80" fill="#fff" opacity=".4"/>
+  <circle cx="340" cy="330" r="70" fill="#4169E1" opacity=".12"/>
+  <!-- blazer -->
+  <path d="M30 400C34 330 105 292 200 292s166 38 170 108z" fill="#243FA8"/>
+  <!-- hijab -->
+  <path d="M114 200C104 108 148 76 200 76s96 32 86 124c-2 64-14 104-44 130-26 10-58 10-84 0-30-26-42-66-44-130z" fill="#7C9BFF"/>
+  <path d="M146 306c22 16 86 16 108 0" fill="none" stroke="#5B7FF0" stroke-width="4" stroke-linecap="round"/>
+  <!-- face -->
+  <ellipse cx="200" cy="200" rx="54" ry="66" fill="#F0BE9A" stroke="#6F8EF5" stroke-width="3"/>
+  <g fill="none" stroke="#3A2A28" stroke-width="4" stroke-linecap="round"><path d="M166 176q12-7 24 0"/><path d="M210 176q12-7 24 0"/></g>
+  <circle cx="178" cy="194" r="5.5" fill="#2B1E1E"/><circle cx="222" cy="194" r="5.5" fill="#2B1E1E"/>
+  <circle cx="180" cy="192" r="1.8" fill="#fff"/><circle cx="224" cy="192" r="1.8" fill="#fff"/>
+  <circle cx="160" cy="222" r="10" fill="#F28B82" opacity=".25"/><circle cx="240" cy="222" r="10" fill="#F28B82" opacity=".25"/>
+  <path d="M200 198l-5 20q5 4 10 0" fill="none" stroke="#D49A76" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 240q18 14 36 0" fill="none" stroke="#B5524B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="200" cy="322" r="7" fill="#FFC857"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E3E8FF"/><stop offset="1" stop-color="#F7F9FF"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4169E1"/><stop offset="1" stop-color="#172B85"/></linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg)"/>
+  <circle cx="410" cy="60" r="95" fill="#4169E1" opacity=".08"/>
+  <circle cx="50" cy="270" r="75" fill="#4169E1" opacity=".08"/>
+  <!-- Browser window -->
+  <rect x="70" y="40" width="290" height="200" rx="14" fill="#fff" stroke="#E5EAF5" stroke-width="2"/>
+  <path d="M70 54a14 14 0 0 1 14-14h262a14 14 0 0 1 14 14v20H70z" fill="#F0F3FF"/>
+  <circle cx="88" cy="57" r="4" fill="#FF7A7A"/><circle cx="102" cy="57" r="4" fill="#FFC857"/><circle cx="116" cy="57" r="4" fill="#4CD3A0"/>
+  <rect x="136" y="51" width="150" height="12" rx="6" fill="#fff"/>
+  <!-- Hero block -->
+  <rect x="86" y="88" width="258" height="64" rx="10" fill="url(#ac)"/>
+  <rect x="100" y="104" width="110" height="9" rx="4.5" fill="#fff"/>
+  <rect x="100" y="120" width="76" height="6" rx="3" fill="#fff" opacity=".6"/>
+  <rect x="100" y="134" width="46" height="10" rx="5" fill="#fff"/>
+  <!-- Content cards -->
+  <g fill="#F0F3FF"><rect x="86" y="164" width="78" height="62" rx="8"/><rect x="176" y="164" width="78" height="62" rx="8"/><rect x="266" y="164" width="78" height="62" rx="8"/></g>
+  <circle cx="102" cy="180" r="7" fill="#4169E1"/><circle cx="192" cy="180" r="7" fill="#172B85"/><circle cx="282" cy="180" r="7" fill="#4169E1"/>
+  <g fill="#C9D4FF"><rect x="96" y="196" width="56" height="6" rx="3"/><rect x="96" y="208" width="38" height="6" rx="3"/><rect x="186" y="196" width="56" height="6" rx="3"/><rect x="186" y="208" width="38" height="6" rx="3"/><rect x="276" y="196" width="56" height="6" rx="3"/><rect x="276" y="208" width="38" height="6" rx="3"/></g>
+  <!-- Colour palette card -->
+  <rect x="340" y="110" width="96" height="130" rx="14" fill="#fff" stroke="#E5EAF5" stroke-width="2"/>
+  <circle cx="366" cy="140" r="14" fill="#172B85"/><circle cx="410" cy="140" r="14" fill="#243FA8"/>
+  <circle cx="366" cy="184" r="14" fill="#4169E1"/><circle cx="410" cy="184" r="14" fill="#E3E8FF" stroke="#C9D4FF" stroke-width="2"/>
+  <rect x="356" y="214" width="64" height="8" rx="4" fill="#E5EAF5"/>
+</svg>

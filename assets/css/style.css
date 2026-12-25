@@ -641,7 +641,7 @@ html.aos-failed [data-aos] {
 
 @media (max-width: 375px) {
   .wtc-brand { gap: .5rem; margin-right: .5rem; }
-  .wtc-brand__mark { width: 38px; height: 38px; }
+  .wtc-brand__mark { width: 48px; height: 48px; }
   .wtc-brand__name { font-size: 1.2rem; }
 }
 
